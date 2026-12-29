@@ -1,7 +1,7 @@
 import 'server-only'
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import path from 'node:path'
-import type { Kolo, Situacija, Tip } from './tipovi'
+import type { Kolo, NovacKolo, Situacija, Tip } from './tipovi'
 
 const koren = path.join(process.cwd(), 'data')
 const citaj = <T,>(ime: string): T => JSON.parse(readFileSync(path.join(koren, ime), 'utf8')) as T
@@ -30,3 +30,11 @@ export const kolaSaFajlom = () =>
 /** Sva kola: ona iz dnevnika i ona sa fajlom. */
 export const svaKola = () =>
   [...new Set([...dnevnik().tipovi.map((t) => t.kolo), ...kolaSaFajlom()])].sort((a, b) => a - b)
+
+/** Poslednje kolo za koje postoje preseci Polymarketa i novca. */
+export const zadnjiNovac = (): NovacKolo | null => {
+  const mapa = path.join(koren, 'novac')
+  if (!existsSync(mapa)) return null
+  const zadnje = readdirSync(mapa).map((f) => Number(f.replace('.json', ''))).filter(Number.isInteger).sort((a, b) => a - b).at(-1)
+  return zadnje === undefined ? null : citaj<NovacKolo>(`novac/${zadnje}.json`)
+}

@@ -36,3 +36,23 @@ export type Kolo = {
 }
 
 export type Situacija = { naziv: string; s2025: [number, number]; s2026: [number, number]; status: 'papir' | 'podatak' | 'ne' }
+
+/** Udeo novca i tiketa. Uvek iz ugla domaćina, a kod ukupnih poena iz ugla Više. */
+export type Udeo = { linija: number | null; novac: number; tiketi: number }
+
+export type NovacMec = {
+  polymarket: { domacin: number; gost: number; hendikep: number | null; total: number | null; promet: number | null } | null
+  novac: { pobednik: Udeo | null; hendikep: Udeo | null; total: Udeo | null } | null
+}
+
+export type Presek = {
+  vreme: string
+  izvori: { polymarket: string | null; novac: string | null }
+  mecevi: Record<string, NovacMec>
+}
+
+export type NovacKolo = {
+  kolo: number
+  mecevi: Record<string, { domacin: string; gost: string; pocetak: string }>
+  preseci: Presek[]
+}

@@ -1,0 +1,500 @@
+{
+ "kolo": 17,
+ "mecevi": {
+  "cin-bal": {
+   "domacin": "CIN",
+   "gost": "BAL",
+   "pocetak": "2027-01-01T02:15:00+01:00"
+  },
+  "jax-was": {
+   "domacin": "JAX",
+   "gost": "WAS",
+   "pocetak": "2027-01-02T22:30:00+01:00"
+  },
+  "lac-kc": {
+   "domacin": "LAC",
+   "gost": "KC",
+   "pocetak": "2027-01-03T02:00:00+01:00"
+  },
+  "cle-ind": {
+   "domacin": "CLE",
+   "gost": "IND",
+   "pocetak": "2027-01-03T19:00:00+01:00"
+  },
+  "ten-pit": {
+   "domacin": "TEN",
+   "gost": "PIT",
+   "pocetak": "2027-01-03T19:00:00+01:00"
+  },
+  "atl-no": {
+   "domacin": "ATL",
+   "gost": "NO",
+   "pocetak": "2027-01-03T19:00:00+01:00"
+  },
+  "dal-nyg": {
+   "domacin": "DAL",
+   "gost": "NYG",
+   "pocetak": "2027-01-03T19:00:00+01:00"
+  },
+  "mia-buf": {
+   "domacin": "MIA",
+   "gost": "BUF",
+   "pocetak": "2027-01-03T19:00:00+01:00"
+  },
+  "tb-la": {
+   "domacin": "TB",
+   "gost": "LA",
+   "pocetak": "2027-01-03T19:00:00+01:00"
+  },
+  "nyj-min": {
+   "domacin": "NYJ",
+   "gost": "MIN",
+   "pocetak": "2027-01-03T19:00:00+01:00"
+  },
+  "car-sea": {
+   "domacin": "CAR",
+   "gost": "SEA",
+   "pocetak": "2027-01-03T19:00:00+01:00"
+  },
+  "sf-phi": {
+   "domacin": "SF",
+   "gost": "PHI",
+   "pocetak": "2027-01-03T22:25:00+01:00"
+  },
+  "ari-lv": {
+   "domacin": "ARI",
+   "gost": "LV",
+   "pocetak": "2027-01-03T22:05:00+01:00"
+  },
+  "chi-det": {
+   "domacin": "CHI",
+   "gost": "DET",
+   "pocetak": "2027-01-03T22:25:00+01:00"
+  },
+  "ne-den": {
+   "domacin": "NE",
+   "gost": "DEN",
+   "pocetak": "2027-01-04T02:20:00+01:00"
+  },
+  "gb-hou": {
+   "domacin": "GB",
+   "gost": "HOU",
+   "pocetak": "2027-01-05T02:15:00+01:00"
+  }
+ },
+ "preseci": [
+  {
+   "vreme": "2026-12-30T00:20:00+01:00",
+   "izvori": {
+    "polymarket": "2026-12-29T22:42:00+01:00",
+    "novac": "2026-12-30T00:06:00+01:00"
+   },
+   "mecevi": {
+    "cin-bal": {
+     "polymarket": {
+      "domacin": 82,
+      "gost": 19,
+      "hendikep": -10.5,
+      "total": 52.5,
+      "promet": 32140
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 85,
+       "tiketi": 91
+      },
+      "hendikep": {
+       "linija": -10.5,
+       "novac": 85,
+       "tiketi": 71
+      },
+      "total": null
+     }
+    },
+    "jax-was": {
+     "polymarket": {
+      "domacin": 74,
+      "gost": 27,
+      "hendikep": -6.5,
+      "total": 44.5,
+      "promet": 8290
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 31,
+       "tiketi": 84
+      },
+      "hendikep": {
+       "linija": -6.5,
+       "novac": 12,
+       "tiketi": 52
+      },
+      "total": {
+       "linija": 43.5,
+       "novac": 1,
+       "tiketi": 62
+      }
+     }
+    },
+    "lac-kc": {
+     "polymarket": {
+      "domacin": 24,
+      "gost": 77,
+      "hendikep": 7.5,
+      "total": 44.5,
+      "promet": 20310
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 17,
+       "tiketi": 8
+      },
+      "hendikep": {
+       "linija": 7.5,
+       "novac": 47,
+       "tiketi": 40
+      },
+      "total": {
+       "linija": 43.5,
+       "novac": 1,
+       "tiketi": 82
+      }
+     }
+    },
+    "cle-ind": {
+     "polymarket": {
+      "domacin": 68,
+      "gost": 33,
+      "hendikep": -4.5,
+      "total": 40.5,
+      "promet": 3320
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 91,
+       "tiketi": 83
+      },
+      "hendikep": {
+       "linija": -4.5,
+       "novac": 90,
+       "tiketi": 79
+      },
+      "total": {
+       "linija": 40.5,
+       "novac": 100,
+       "tiketi": 100
+      }
+     }
+    },
+    "ten-pit": {
+     "polymarket": {
+      "domacin": 46,
+      "gost": 55,
+      "hendikep": 1.5,
+      "total": 38.5,
+      "promet": 7350
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 38,
+       "tiketi": 56
+      },
+      "hendikep": {
+       "linija": 2.5,
+       "novac": 57,
+       "tiketi": 67
+      },
+      "total": {
+       "linija": 37.5,
+       "novac": 0,
+       "tiketi": 0
+      }
+     }
+    },
+    "atl-no": {
+     "polymarket": {
+      "domacin": 40,
+      "gost": 61,
+      "hendikep": 2.5,
+      "total": 44.5,
+      "promet": 5110
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 25,
+       "tiketi": 27
+      },
+      "hendikep": {
+       "linija": 3,
+       "novac": 77,
+       "tiketi": 29
+      },
+      "total": {
+       "linija": 44.5,
+       "novac": 2,
+       "tiketi": 75
+      }
+     }
+    },
+    "dal-nyg": {
+     "polymarket": {
+      "domacin": 63,
+      "gost": 38,
+      "hendikep": -3.5,
+      "total": 54.5,
+      "promet": 6810
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 21,
+       "tiketi": 34
+      },
+      "hendikep": {
+       "linija": -3.5,
+       "novac": 84,
+       "tiketi": 39
+      },
+      "total": {
+       "linija": 53.5,
+       "novac": 9,
+       "tiketi": 60
+      }
+     }
+    },
+    "mia-buf": {
+     "polymarket": {
+      "domacin": 8,
+      "gost": 93,
+      "hendikep": 16.5,
+      "total": 44.5,
+      "promet": 10870
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 44,
+       "tiketi": 13
+      },
+      "hendikep": {
+       "linija": 17.5,
+       "novac": 13,
+       "tiketi": 55
+      },
+      "total": null
+     }
+    },
+    "tb-la": {
+     "polymarket": {
+      "domacin": 36,
+      "gost": 65,
+      "hendikep": 4.5,
+      "total": 40.5,
+      "promet": 5650
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 31,
+       "tiketi": 20
+      },
+      "hendikep": {
+       "linija": 3.5,
+       "novac": 83,
+       "tiketi": 35
+      },
+      "total": {
+       "linija": 40.5,
+       "novac": 100,
+       "tiketi": 100
+      }
+     }
+    },
+    "nyj-min": {
+     "polymarket": {
+      "domacin": 34,
+      "gost": 67,
+      "hendikep": 4.5,
+      "total": 38.5,
+      "promet": 15220
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 54,
+       "tiketi": 20
+      },
+      "hendikep": {
+       "linija": 4.5,
+       "novac": 56,
+       "tiketi": 49
+      },
+      "total": {
+       "linija": 37.5,
+       "novac": 19,
+       "tiketi": 80
+      }
+     }
+    },
+    "car-sea": {
+     "polymarket": {
+      "domacin": 37,
+      "gost": 64,
+      "hendikep": 3.5,
+      "total": 44.5,
+      "promet": 4890
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 55,
+       "tiketi": 38
+      },
+      "hendikep": {
+       "linija": 3.5,
+       "novac": 38,
+       "tiketi": 47
+      },
+      "total": {
+       "linija": 45.5,
+       "novac": 0,
+       "tiketi": 64
+      }
+     }
+    },
+    "sf-phi": {
+     "polymarket": {
+      "domacin": 93,
+      "gost": 8,
+      "hendikep": -16.5,
+      "total": 40.5,
+      "promet": 6700
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 45,
+       "tiketi": 86
+      },
+      "hendikep": {
+       "linija": -16.5,
+       "novac": 7,
+       "tiketi": 38
+      },
+      "total": {
+       "linija": 40.5,
+       "novac": 1,
+       "tiketi": 43
+      }
+     }
+    },
+    "ari-lv": {
+     "polymarket": {
+      "domacin": 31,
+      "gost": 70,
+      "hendikep": 5.5,
+      "total": 46.5,
+      "promet": 3910
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 32,
+       "tiketi": 13
+      },
+      "hendikep": {
+       "linija": 5.5,
+       "novac": 3,
+       "tiketi": 24
+      },
+      "total": {
+       "linija": 46.5,
+       "novac": 100,
+       "tiketi": 100
+      }
+     }
+    },
+    "chi-det": {
+     "polymarket": {
+      "domacin": 67,
+      "gost": 34,
+      "hendikep": -5.5,
+      "total": 50.5,
+      "promet": 3720
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 46,
+       "tiketi": 60
+      },
+      "hendikep": {
+       "linija": -5.5,
+       "novac": 19,
+       "tiketi": 10
+      },
+      "total": null
+     }
+    },
+    "ne-den": {
+     "polymarket": {
+      "domacin": 41,
+      "gost": 60,
+      "hendikep": 2.5,
+      "total": 38.5,
+      "promet": 1870
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 77,
+       "tiketi": 52
+      },
+      "hendikep": {
+       "linija": 3,
+       "novac": 89,
+       "tiketi": 74
+      },
+      "total": {
+       "linija": 38.5,
+       "novac": 89,
+       "tiketi": 50
+      }
+     }
+    },
+    "gb-hou": {
+     "polymarket": {
+      "domacin": 65,
+      "gost": 37,
+      "hendikep": null,
+      "total": null,
+      "promet": null
+     },
+     "novac": {
+      "pobednik": {
+       "linija": null,
+       "novac": 89,
+       "tiketi": 89
+      },
+      "hendikep": {
+       "linija": -3.5,
+       "novac": 100,
+       "tiketi": 100
+      },
+      "total": {
+       "linija": 41.5,
+       "novac": 0,
+       "tiketi": 25
+      }
+     }
+    }
+   }
+  }
+ ]
+}

@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation'
 
 const STRANE = [
   { put: '/kolo', naziv: 'Kolo' },
+  { put: '/novac', naziv: 'Novac' },
   { put: '/dnevnik', naziv: 'Dnevnik' },
   { put: '/merenje', naziv: 'Merenje' },
 ]

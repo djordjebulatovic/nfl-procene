@@ -1,5 +1,5 @@
 // Proverava podatke pre objave. Ako nešto nije u redu, objava se zaustavlja i ostaje stara verzija.
-import { readdirSync, readFileSync } from 'node:fs'
+import { existsSync, readdirSync, readFileSync } from 'node:fs'
 
 const greske = []
 const trazi = (uslov, poruka) => uslov || greske.push(poruka)
@@ -33,6 +33,21 @@ for (const f of readdirSync('data/kola')) {
       trazi(p.kvota === null || p.kvota > 1, `${g} ${p.id}: kvota ${p.kvota}`)
       trazi(ishodi.includes(p.ishod), `${g} ${p.id}: ishod mora biti W, L ili null`)
       if (p.izabrana && p.kvota) trazi(p.procenat >= 100 / p.kvota + 2, `${g} ${p.id}: izabrana, a nije 2 poena iznad praga`)
+    }
+  }
+}
+for (const f of existsSync('data/novac') ? readdirSync('data/novac') : []) {
+  const k = citaj(`data/novac/${f}`)
+  if (!k) continue
+  let pre = 0
+  for (const p of k.preseci) {
+    const t = Date.parse(p.vreme)
+    trazi(t > pre, `novac/${f} ${p.vreme}: preseci moraju ići po vremenu`); pre = t
+    for (const [id, m] of Object.entries(p.mecevi)) {
+      const g = `novac/${f} ${p.vreme} ${id}`
+      trazi(k.mecevi[id], `${g}: meč nije na spisku`)
+      for (const u of Object.values(m.novac ?? {})) trazi(!u || (u.novac >= 0 && u.novac <= 100 && u.tiketi >= 0 && u.tiketi <= 100), `${g}: udeo van opsega`)
+      if (m.polymarket) trazi(m.polymarket.domacin + m.polymarket.gost >= 94 && m.polymarket.domacin + m.polymarket.gost <= 110, `${g}: Polymarket cene`)
     }
   }
 }

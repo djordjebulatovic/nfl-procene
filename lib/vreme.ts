@@ -19,3 +19,9 @@ export const kratakDatum = (iso: string) => {
   const [g, m, d] = iso.split('-').map(Number)
   return `${d}.${m}.${g}.`
 }
+
+/** Na primer „30.12. u 12:41“ */
+export const kratkoVreme = (iso: string) => {
+  const d = delovi(iso)
+  return `${d.datum} u ${d.sat}`
+}
