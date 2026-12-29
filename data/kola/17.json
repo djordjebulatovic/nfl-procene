@@ -1,0 +1,364 @@
+{
+ "kolo": 17,
+ "naslov": "Kolo 17",
+ "linije": {
+  "izvor": "nflverse",
+  "datum": "2026-12-29"
+ },
+ "mecevi": [
+  {
+   "id": "cin-bal",
+   "pocetak": "2027-01-01T02:15:00+01:00",
+   "domacin": "CIN",
+   "gost": "BAL",
+   "linijaSad": {
+    "hendikep": -8.5,
+    "total": 51.5
+   },
+   "linijaBb": null,
+   "status": "priprema",
+   "priprema": "Prva proba na papiru. Priprema stiže u četvrtak u 17:30, a izbor posle liste neaktivnih, u petak u 00:50.",
+   "kandidati": [
+    "Manje na prvog RB-a Baltimora, kad vidimo liniju i ko igra"
+   ],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "jax-was",
+   "pocetak": "2027-01-02T22:30:00+01:00",
+   "domacin": "JAX",
+   "gost": "WAS",
+   "linijaSad": {
+    "hendikep": -6.5,
+    "total": 45.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "lac-kc",
+   "pocetak": "2027-01-03T02:00:00+01:00",
+   "domacin": "LAC",
+   "gost": "KC",
+   "linijaSad": {
+    "hendikep": 7.5,
+    "total": 43.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "atl-no",
+   "pocetak": "2027-01-03T19:00:00+01:00",
+   "domacin": "ATL",
+   "gost": "NO",
+   "linijaSad": {
+    "hendikep": 3.0,
+    "total": 44.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "car-sea",
+   "pocetak": "2027-01-03T19:00:00+01:00",
+   "domacin": "CAR",
+   "gost": "SEA",
+   "linijaSad": {
+    "hendikep": 3.0,
+    "total": 45.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "cle-ind",
+   "pocetak": "2027-01-03T19:00:00+01:00",
+   "domacin": "CLE",
+   "gost": "IND",
+   "linijaSad": {
+    "hendikep": -4.5,
+    "total": 40.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "dal-nyg",
+   "pocetak": "2027-01-03T19:00:00+01:00",
+   "domacin": "DAL",
+   "gost": "NYG",
+   "linijaSad": {
+    "hendikep": -3.5,
+    "total": 53.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "mia-buf",
+   "pocetak": "2027-01-03T19:00:00+01:00",
+   "domacin": "MIA",
+   "gost": "BUF",
+   "linijaSad": {
+    "hendikep": 16.5,
+    "total": 43.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "nyj-min",
+   "pocetak": "2027-01-03T19:00:00+01:00",
+   "domacin": "NYJ",
+   "gost": "MIN",
+   "linijaSad": {
+    "hendikep": 4.5,
+    "total": 37.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "tb-la",
+   "pocetak": "2027-01-03T19:00:00+01:00",
+   "domacin": "TB",
+   "gost": "LA",
+   "linijaSad": {
+    "hendikep": 3.5,
+    "total": 40.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "ten-pit",
+   "pocetak": "2027-01-03T19:00:00+01:00",
+   "domacin": "TEN",
+   "gost": "PIT",
+   "linijaSad": {
+    "hendikep": 1.5,
+    "total": 37.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "ari-lv",
+   "pocetak": "2027-01-03T22:05:00+01:00",
+   "domacin": "ARI",
+   "gost": "LV",
+   "linijaSad": {
+    "hendikep": 5.5,
+    "total": 46.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "chi-det",
+   "pocetak": "2027-01-03T22:25:00+01:00",
+   "domacin": "CHI",
+   "gost": "DET",
+   "linijaSad": {
+    "hendikep": -4.5,
+    "total": 49.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "sf-phi",
+   "pocetak": "2027-01-03T22:25:00+01:00",
+   "domacin": "SF",
+   "gost": "PHI",
+   "linijaSad": {
+    "hendikep": -16.5,
+    "total": 40.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "ne-den",
+   "pocetak": "2027-01-04T02:20:00+01:00",
+   "domacin": "NE",
+   "gost": "DEN",
+   "linijaSad": {
+    "hendikep": 3.0,
+    "total": 38.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  },
+  {
+   "id": "gb-hou",
+   "pocetak": "2027-01-05T02:15:00+01:00",
+   "domacin": "GB",
+   "gost": "HOU",
+   "linijaSad": {
+    "hendikep": -3.5,
+    "total": 41.5
+   },
+   "linijaBb": null,
+   "status": "ceka",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": null,
+   "procene": [],
+   "provere": {
+    "sharp": null,
+    "polymarket": null,
+    "sudija": null
+   },
+   "rezultat": null
+  }
+ ]
+}

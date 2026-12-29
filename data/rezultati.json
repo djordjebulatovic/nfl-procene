@@ -1,0 +1,1202 @@
+{
+"1-SEA-NE": {
+"pocetak": "2026-09-10T02:20:00+02:00",
+"domacin": 13,
+"gost": 10
+},
+"1-LA-SF": {
+"pocetak": "2026-09-11T02:35:00+02:00",
+"domacin": 7,
+"gost": 27
+},
+"1-CAR-CHI": {
+"pocetak": "2026-09-13T19:00:00+02:00",
+"domacin": 37,
+"gost": 59
+},
+"1-CIN-TB": {
+"pocetak": "2026-09-13T19:00:00+02:00",
+"domacin": 33,
+"gost": 27
+},
+"1-DET-NO": {
+"pocetak": "2026-09-13T19:00:00+02:00",
+"domacin": 31,
+"gost": 30
+},
+"1-HOU-BUF": {
+"pocetak": "2026-09-13T19:00:00+02:00",
+"domacin": 31,
+"gost": 36
+},
+"1-IND-BAL": {
+"pocetak": "2026-09-13T19:00:00+02:00",
+"domacin": 23,
+"gost": 41
+},
+"1-JAX-CLE": {
+"pocetak": "2026-09-13T19:00:00+02:00",
+"domacin": 34,
+"gost": 10
+},
+"1-PIT-ATL": {
+"pocetak": "2026-09-13T19:00:00+02:00",
+"domacin": 20,
+"gost": 13
+},
+"1-TEN-NYJ": {
+"pocetak": "2026-09-13T19:00:00+02:00",
+"domacin": 10,
+"gost": 23
+},
+"1-LAC-ARI": {
+"pocetak": "2026-09-13T22:25:00+02:00",
+"domacin": 14,
+"gost": 26
+},
+"1-LV-MIA": {
+"pocetak": "2026-09-13T22:25:00+02:00",
+"domacin": 27,
+"gost": 13
+},
+"1-MIN-GB": {
+"pocetak": "2026-09-13T22:25:00+02:00",
+"domacin": 39,
+"gost": 22
+},
+"1-PHI-WAS": {
+"pocetak": "2026-09-13T22:25:00+02:00",
+"domacin": 24,
+"gost": 22
+},
+"1-NYG-DAL": {
+"pocetak": "2026-09-14T02:20:00+02:00",
+"domacin": 28,
+"gost": 20
+},
+"1-KC-DEN": {
+"pocetak": "2026-09-15T02:15:00+02:00",
+"domacin": 31,
+"gost": 10
+},
+"2-BUF-DET": {
+"pocetak": "2026-09-18T02:15:00+02:00",
+"domacin": 41,
+"gost": 31
+},
+"2-ATL-CAR": {
+"pocetak": "2026-09-20T19:00:00+02:00",
+"domacin": 3,
+"gost": 34
+},
+"2-BAL-NO": {
+"pocetak": "2026-09-20T19:00:00+02:00",
+"domacin": 17,
+"gost": 24
+},
+"2-CHI-MIN": {
+"pocetak": "2026-09-20T19:00:00+02:00",
+"domacin": 3,
+"gost": 9
+},
+"2-HOU-CIN": {
+"pocetak": "2026-09-20T19:00:00+02:00",
+"domacin": 6,
+"gost": 20
+},
+"2-NE-PIT": {
+"pocetak": "2026-09-20T19:00:00+02:00",
+"domacin": 20,
+"gost": 3
+},
+"2-NYJ-GB": {
+"pocetak": "2026-09-20T19:00:00+02:00",
+"domacin": 17,
+"gost": 20
+},
+"2-TB-CLE": {
+"pocetak": "2026-09-20T19:00:00+02:00",
+"domacin": 19,
+"gost": 23
+},
+"2-TEN-PHI": {
+"pocetak": "2026-09-20T19:00:00+02:00",
+"domacin": 20,
+"gost": 24
+},
+"2-DEN-JAX": {
+"pocetak": "2026-09-20T22:05:00+02:00",
+"domacin": 20,
+"gost": 13
+},
+"2-LAC-LV": {
+"pocetak": "2026-09-20T22:05:00+02:00",
+"domacin": 14,
+"gost": 26
+},
+"2-ARI-SEA": {
+"pocetak": "2026-09-20T22:25:00+02:00",
+"domacin": 7,
+"gost": 31
+},
+"2-DAL-WAS": {
+"pocetak": "2026-09-20T22:25:00+02:00",
+"domacin": 37,
+"gost": 20
+},
+"2-SF-MIA": {
+"pocetak": "2026-09-20T22:25:00+02:00",
+"domacin": 35,
+"gost": 13
+},
+"2-KC-IND": {
+"pocetak": "2026-09-21T02:20:00+02:00",
+"domacin": 33,
+"gost": 30
+},
+"2-LA-NYG": {
+"pocetak": "2026-09-22T02:15:00+02:00",
+"domacin": 28,
+"gost": 6
+},
+"3-GB-ATL": {
+"pocetak": "2026-09-25T02:15:00+02:00",
+"domacin": 14,
+"gost": 35
+},
+"3-BUF-LAC": {
+"pocetak": "2026-09-27T19:00:00+02:00",
+"domacin": 24,
+"gost": 16
+},
+"3-CLE-CAR": {
+"pocetak": "2026-09-27T19:00:00+02:00",
+"domacin": 21,
+"gost": 18
+},
+"3-DET-NYJ": {
+"pocetak": "2026-09-27T19:00:00+02:00",
+"domacin": 31,
+"gost": 24
+},
+"3-IND-HOU": {
+"pocetak": "2026-09-27T19:00:00+02:00",
+"domacin": 19,
+"gost": 17
+},
+"3-JAX-NE": {
+"pocetak": "2026-09-27T19:00:00+02:00",
+"domacin": 35,
+"gost": 6
+},
+"3-MIA-KC": {
+"pocetak": "2026-09-27T19:00:00+02:00",
+"domacin": 10,
+"gost": 24
+},
+"3-NYG-TEN": {
+"pocetak": "2026-09-27T19:00:00+02:00",
+"domacin": 12,
+"gost": 7
+},
+"3-PIT-CIN": {
+"pocetak": "2026-09-27T19:00:00+02:00",
+"domacin": 30,
+"gost": 27
+},
+"3-WAS-SEA": {
+"pocetak": "2026-09-27T19:00:00+02:00",
+"domacin": 33,
+"gost": 31
+},
+"3-SF-ARI": {
+"pocetak": "2026-09-27T22:05:00+02:00",
+"domacin": 36,
+"gost": 30
+},
+"3-TB-MIN": {
+"pocetak": "2026-09-27T22:05:00+02:00",
+"domacin": 16,
+"gost": 23
+},
+"3-DAL-BAL": {
+"pocetak": "2026-09-27T22:25:00+02:00",
+"domacin": 31,
+"gost": 34
+},
+"3-NO-LV": {
+"pocetak": "2026-09-27T22:25:00+02:00",
+"domacin": 27,
+"gost": 35
+},
+"3-DEN-LA": {
+"pocetak": "2026-09-28T02:20:00+02:00",
+"domacin": 30,
+"gost": 26
+},
+"3-CHI-PHI": {
+"pocetak": "2026-09-29T02:15:00+02:00",
+"domacin": 27,
+"gost": 7
+},
+"4-CLE-PIT": {
+"pocetak": "2026-10-02T02:15:00+02:00",
+"domacin": 27,
+"gost": 24
+},
+"4-WAS-IND": {
+"pocetak": "2026-10-04T15:30:00+02:00",
+"domacin": 13,
+"gost": 30
+},
+"4-BAL-TEN": {
+"pocetak": "2026-10-04T19:00:00+02:00",
+"domacin": 24,
+"gost": 18
+},
+"4-BUF-NE": {
+"pocetak": "2026-10-04T19:00:00+02:00",
+"domacin": 26,
+"gost": 29
+},
+"4-CHI-NYJ": {
+"pocetak": "2026-10-04T19:00:00+02:00",
+"domacin": 23,
+"gost": 12
+},
+"4-CIN-JAX": {
+"pocetak": "2026-10-04T19:00:00+02:00",
+"domacin": 17,
+"gost": 22
+},
+"4-HOU-DAL": {
+"pocetak": "2026-10-04T19:00:00+02:00",
+"domacin": 30,
+"gost": 34
+},
+"4-NYG-ARI": {
+"pocetak": "2026-10-04T19:00:00+02:00",
+"domacin": 36,
+"gost": 24
+},
+"4-PHI-LA": {
+"pocetak": "2026-10-04T19:00:00+02:00",
+"domacin": 20,
+"gost": 24
+},
+"4-TB-GB": {
+"pocetak": "2026-10-04T19:00:00+02:00",
+"domacin": 14,
+"gost": 17
+},
+"4-MIN-MIA": {
+"pocetak": "2026-10-04T22:05:00+02:00",
+"domacin": 15,
+"gost": 10
+},
+"4-LV-KC": {
+"pocetak": "2026-10-04T22:25:00+02:00",
+"domacin": 27,
+"gost": 30
+},
+"4-SEA-LAC": {
+"pocetak": "2026-10-04T22:25:00+02:00",
+"domacin": 30,
+"gost": 23
+},
+"4-SF-DEN": {
+"pocetak": "2026-10-04T22:25:00+02:00",
+"domacin": 24,
+"gost": 14
+},
+"4-CAR-DET": {
+"pocetak": "2026-10-05T02:20:00+02:00",
+"domacin": 32,
+"gost": 26
+},
+"4-NO-ATL": {
+"pocetak": "2026-10-06T02:15:00+02:00",
+"domacin": 24,
+"gost": 45
+},
+"5-DAL-TB": {
+"pocetak": "2026-10-09T02:15:00+02:00",
+"domacin": 16,
+"gost": 24
+},
+"5-JAX-PHI": {
+"pocetak": "2026-10-11T15:30:00+02:00",
+"domacin": 19,
+"gost": 17
+},
+"5-GB-CHI": {
+"pocetak": "2026-10-11T19:00:00+02:00",
+"domacin": 31,
+"gost": 7
+},
+"5-MIA-CIN": {
+"pocetak": "2026-10-11T19:00:00+02:00",
+"domacin": 24,
+"gost": 31
+},
+"5-NE-LV": {
+"pocetak": "2026-10-11T19:00:00+02:00",
+"domacin": 45,
+"gost": 17
+},
+"5-NO-MIN": {
+"pocetak": "2026-10-11T19:00:00+02:00",
+"domacin": 13,
+"gost": 23
+},
+"5-NYJ-CLE": {
+"pocetak": "2026-10-11T19:00:00+02:00",
+"domacin": 17,
+"gost": 12
+},
+"5-PIT-IND": {
+"pocetak": "2026-10-11T19:00:00+02:00",
+"domacin": 34,
+"gost": 22
+},
+"5-TEN-HOU": {
+"pocetak": "2026-10-11T19:00:00+02:00",
+"domacin": 3,
+"gost": 26
+},
+"5-WAS-NYG": {
+"pocetak": "2026-10-11T19:00:00+02:00",
+"domacin": 27,
+"gost": 27
+},
+"5-LAC-DEN": {
+"pocetak": "2026-10-11T22:05:00+02:00",
+"domacin": 17,
+"gost": 23
+},
+"5-ARI-DET": {
+"pocetak": "2026-10-11T22:25:00+02:00",
+"domacin": 21,
+"gost": 45
+},
+"5-SEA-SF": {
+"pocetak": "2026-10-11T22:25:00+02:00",
+"domacin": 29,
+"gost": 32
+},
+"5-ATL-BAL": {
+"pocetak": "2026-10-12T02:20:00+02:00",
+"domacin": 23,
+"gost": 30
+},
+"5-LA-BUF": {
+"pocetak": "2026-10-13T02:15:00+02:00",
+"domacin": 34,
+"gost": 37
+},
+"6-DEN-SEA": {
+"pocetak": "2026-10-16T02:15:00+02:00",
+"domacin": 17,
+"gost": 14
+},
+"6-JAX-HOU": {
+"pocetak": "2026-10-18T15:30:00+02:00",
+"domacin": 31,
+"gost": 34
+},
+"6-ATL-CHI": {
+"pocetak": "2026-10-18T19:00:00+02:00",
+"domacin": 23,
+"gost": 31
+},
+"6-CLE-BAL": {
+"pocetak": "2026-10-18T19:00:00+02:00",
+"domacin": 13,
+"gost": 10
+},
+"6-IND-TEN": {
+"pocetak": "2026-10-18T19:00:00+02:00",
+"domacin": 20,
+"gost": 26
+},
+"6-NE-NYJ": {
+"pocetak": "2026-10-18T19:00:00+02:00",
+"domacin": 26,
+"gost": 19
+},
+"6-NYG-NO": {
+"pocetak": "2026-10-18T19:00:00+02:00",
+"domacin": 27,
+"gost": 34
+},
+"6-PHI-CAR": {
+"pocetak": "2026-10-18T19:00:00+02:00",
+"domacin": 14,
+"gost": 25
+},
+"6-TB-PIT": {
+"pocetak": "2026-10-18T19:00:00+02:00",
+"domacin": 19,
+"gost": 26
+},
+"6-LA-ARI": {
+"pocetak": "2026-10-18T22:05:00+02:00",
+"domacin": 16,
+"gost": 18
+},
+"6-KC-LAC": {
+"pocetak": "2026-10-18T22:25:00+02:00",
+"domacin": 22,
+"gost": 6
+},
+"6-LV-BUF": {
+"pocetak": "2026-10-18T22:25:00+02:00",
+"domacin": 30,
+"gost": 33
+},
+"6-GB-DAL": {
+"pocetak": "2026-10-19T02:20:00+02:00",
+"domacin": 23,
+"gost": 13
+},
+"6-SF-WAS": {
+"pocetak": "2026-10-20T02:15:00+02:00",
+"domacin": 23,
+"gost": 17
+},
+"7-CHI-NE": {
+"pocetak": "2026-10-23T02:15:00+02:00",
+"domacin": 30,
+"gost": 24
+},
+"7-NO-PIT": {
+"pocetak": "2026-10-25T14:30:00+01:00",
+"domacin": 10,
+"gost": 16
+},
+"7-ATL-SF": {
+"pocetak": "2026-10-25T18:00:00+01:00",
+"domacin": 29,
+"gost": 20
+},
+"7-BAL-CIN": {
+"pocetak": "2026-10-25T18:00:00+01:00",
+"domacin": 13,
+"gost": 35
+},
+"7-CAR-TB": {
+"pocetak": "2026-10-25T18:00:00+01:00",
+"domacin": 13,
+"gost": 43
+},
+"7-HOU-NYG": {
+"pocetak": "2026-10-25T18:00:00+01:00",
+"domacin": 21,
+"gost": 27
+},
+"7-MIN-IND": {
+"pocetak": "2026-10-25T18:00:00+01:00",
+"domacin": 16,
+"gost": 10
+},
+"7-NYJ-MIA": {
+"pocetak": "2026-10-25T18:00:00+01:00",
+"domacin": 25,
+"gost": 28
+},
+"7-TEN-CLE": {
+"pocetak": "2026-10-25T18:00:00+01:00",
+"domacin": 24,
+"gost": 27
+},
+"7-ARI-DEN": {
+"pocetak": "2026-10-25T21:05:00+01:00",
+"domacin": 16,
+"gost": 30
+},
+"7-DET-GB": {
+"pocetak": "2026-10-25T21:25:00+01:00",
+"domacin": 20,
+"gost": 17
+},
+"7-LV-LA": {
+"pocetak": "2026-10-25T21:25:00+01:00",
+"domacin": 21,
+"gost": 35
+},
+"7-SEA-KC": {
+"pocetak": "2026-10-26T01:20:00+01:00",
+"domacin": 20,
+"gost": 3
+},
+"7-PHI-DAL": {
+"pocetak": "2026-10-27T01:15:00+01:00",
+"domacin": 21,
+"gost": 38
+},
+"8-GB-CAR": {
+"pocetak": "2026-10-30T01:15:00+01:00",
+"domacin": 27,
+"gost": 19
+},
+"8-BUF-BAL": {
+"pocetak": "2026-11-01T19:00:00+01:00",
+"domacin": 36,
+"gost": 10
+},
+"8-CIN-TEN": {
+"pocetak": "2026-11-01T19:00:00+01:00",
+"domacin": 43,
+"gost": 36
+},
+"8-DAL-ARI": {
+"pocetak": "2026-11-01T19:00:00+01:00",
+"domacin": 30,
+"gost": 33
+},
+"8-DET-MIN": {
+"pocetak": "2026-11-01T19:00:00+01:00",
+"domacin": 19,
+"gost": 15
+},
+"8-JAX-IND": {
+"pocetak": "2026-11-01T19:00:00+01:00",
+"domacin": 42,
+"gost": 7
+},
+"8-NYJ-LV": {
+"pocetak": "2026-11-01T19:00:00+01:00",
+"domacin": 33,
+"gost": 38
+},
+"8-PIT-CLE": {
+"pocetak": "2026-11-01T19:00:00+01:00",
+"domacin": 27,
+"gost": 6
+},
+"8-TB-ATL": {
+"pocetak": "2026-11-01T19:00:00+01:00",
+"domacin": 16,
+"gost": 0
+},
+"8-LA-LAC": {
+"pocetak": "2026-11-01T22:05:00+01:00",
+"domacin": 24,
+"gost": 9
+},
+"8-DEN-KC": {
+"pocetak": "2026-11-01T22:25:00+01:00",
+"domacin": 28,
+"gost": 24
+},
+"8-MIA-NE": {
+"pocetak": "2026-11-01T22:25:00+01:00",
+"domacin": 19,
+"gost": 24
+},
+"8-WAS-PHI": {
+"pocetak": "2026-11-02T02:20:00+01:00",
+"domacin": 27,
+"gost": 10
+},
+"8-SEA-CHI": {
+"pocetak": "2026-11-03T02:15:00+01:00",
+"domacin": 17,
+"gost": 34
+},
+"9-BAL-JAX": {
+"pocetak": "2026-11-06T02:15:00+01:00",
+"domacin": 10,
+"gost": 33
+},
+"9-ATL-CIN": {
+"pocetak": "2026-11-08T15:30:00+01:00",
+"domacin": 17,
+"gost": 34
+},
+"9-CAR-DEN": {
+"pocetak": "2026-11-08T19:00:00+01:00",
+"domacin": 21,
+"gost": 26
+},
+"9-IND-DAL": {
+"pocetak": "2026-11-08T19:00:00+01:00",
+"domacin": 23,
+"gost": 27
+},
+"9-KC-NYJ": {
+"pocetak": "2026-11-08T19:00:00+01:00",
+"domacin": 35,
+"gost": 12
+},
+"9-MIA-DET": {
+"pocetak": "2026-11-08T19:00:00+01:00",
+"domacin": 9,
+"gost": 19
+},
+"9-NO-CLE": {
+"pocetak": "2026-11-08T19:00:00+01:00",
+"domacin": 23,
+"gost": 22
+},
+"9-PHI-NYG": {
+"pocetak": "2026-11-08T19:00:00+01:00",
+"domacin": 11,
+"gost": 19
+},
+"9-WAS-LA": {
+"pocetak": "2026-11-08T19:00:00+01:00",
+"domacin": 13,
+"gost": 20
+},
+"9-LAC-HOU": {
+"pocetak": "2026-11-08T22:05:00+01:00",
+"domacin": 22,
+"gost": 44
+},
+"9-NE-GB": {
+"pocetak": "2026-11-08T22:25:00+01:00",
+"domacin": 27,
+"gost": 45
+},
+"9-SEA-ARI": {
+"pocetak": "2026-11-08T22:25:00+01:00",
+"domacin": 17,
+"gost": 3
+},
+"9-SF-LV": {
+"pocetak": "2026-11-08T22:25:00+01:00",
+"domacin": 38,
+"gost": 17
+},
+"9-CHI-TB": {
+"pocetak": "2026-11-09T02:20:00+01:00",
+"domacin": 27,
+"gost": 24
+},
+"9-MIN-BUF": {
+"pocetak": "2026-11-10T02:15:00+01:00",
+"domacin": 6,
+"gost": 23
+},
+"10-NYG-WAS": {
+"pocetak": "2026-11-13T02:15:00+01:00",
+"domacin": 21,
+"gost": 24
+},
+"10-DET-NE": {
+"pocetak": "2026-11-15T15:30:00+01:00",
+"domacin": 35,
+"gost": 10
+},
+"10-ATL-KC": {
+"pocetak": "2026-11-15T19:00:00+01:00",
+"domacin": 13,
+"gost": 35
+},
+"10-CLE-HOU": {
+"pocetak": "2026-11-15T19:00:00+01:00",
+"domacin": 27,
+"gost": 24
+},
+"10-GB-MIN": {
+"pocetak": "2026-11-15T19:00:00+01:00",
+"domacin": 10,
+"gost": 30
+},
+"10-IND-MIA": {
+"pocetak": "2026-11-15T19:00:00+01:00",
+"domacin": 24,
+"gost": 22
+},
+"10-NO-CAR": {
+"pocetak": "2026-11-15T19:00:00+01:00",
+"domacin": 17,
+"gost": 20
+},
+"10-NYJ-BUF": {
+"pocetak": "2026-11-15T19:00:00+01:00",
+"domacin": 12,
+"gost": 31
+},
+"10-TEN-JAX": {
+"pocetak": "2026-11-15T19:00:00+01:00",
+"domacin": 23,
+"gost": 40
+},
+"10-ARI-LA": {
+"pocetak": "2026-11-15T22:05:00+01:00",
+"domacin": 6,
+"gost": 34
+},
+"10-LV-SEA": {
+"pocetak": "2026-11-15T22:05:00+01:00",
+"domacin": 13,
+"gost": 21
+},
+"10-DAL-SF": {
+"pocetak": "2026-11-15T22:25:00+01:00",
+"domacin": 40,
+"gost": 46
+},
+"10-CIN-PIT": {
+"pocetak": "2026-11-16T02:20:00+01:00",
+"domacin": 38,
+"gost": 18
+},
+"10-BAL-LAC": {
+"pocetak": "2026-11-17T02:15:00+01:00",
+"domacin": 20,
+"gost": 23
+},
+"11-HOU-IND": {
+"pocetak": "2026-11-20T02:15:00+01:00",
+"domacin": 26,
+"gost": 3
+},
+"11-BUF-MIA": {
+"pocetak": "2026-11-22T19:00:00+01:00",
+"domacin": 26,
+"gost": 9
+},
+"11-CAR-BAL": {
+"pocetak": "2026-11-22T19:00:00+01:00",
+"domacin": 35,
+"gost": 33
+},
+"11-CHI-NO": {
+"pocetak": "2026-11-22T19:00:00+01:00",
+"domacin": 21,
+"gost": 13
+},
+"11-DAL-TEN": {
+"pocetak": "2026-11-22T19:00:00+01:00",
+"domacin": 51,
+"gost": 30
+},
+"11-DET-TB": {
+"pocetak": "2026-11-22T19:00:00+01:00",
+"domacin": 31,
+"gost": 21
+},
+"11-KC-ARI": {
+"pocetak": "2026-11-22T19:00:00+01:00",
+"domacin": 34,
+"gost": 7
+},
+"11-PHI-PIT": {
+"pocetak": "2026-11-22T19:00:00+01:00",
+"domacin": 19,
+"gost": 16
+},
+"11-LAC-NYJ": {
+"pocetak": "2026-11-22T22:05:00+01:00",
+"domacin": 24,
+"gost": 27
+},
+"11-DEN-LV": {
+"pocetak": "2026-11-22T22:25:00+01:00",
+"domacin": 38,
+"gost": 24
+},
+"11-NYG-JAX": {
+"pocetak": "2026-11-22T22:25:00+01:00",
+"domacin": 23,
+"gost": 18
+},
+"11-SF-MIN": {
+"pocetak": "2026-11-23T02:20:00+01:00",
+"domacin": 35,
+"gost": 10
+},
+"11-WAS-CIN": {
+"pocetak": "2026-11-24T02:15:00+01:00",
+"domacin": 22,
+"gost": 20
+},
+"12-LA-GB": {
+"pocetak": "2026-11-26T02:00:00+01:00",
+"domacin": 26,
+"gost": 13
+},
+"12-DET-CHI": {
+"pocetak": "2026-11-26T19:00:00+01:00",
+"domacin": 35,
+"gost": 39
+},
+"12-DAL-PHI": {
+"pocetak": "2026-11-26T22:30:00+01:00",
+"domacin": 38,
+"gost": 39
+},
+"12-BUF-KC": {
+"pocetak": "2026-11-27T02:20:00+01:00",
+"domacin": 13,
+"gost": 10
+},
+"12-PIT-DEN": {
+"pocetak": "2026-11-27T21:00:00+01:00",
+"domacin": 27,
+"gost": 5
+},
+"12-CIN-NO": {
+"pocetak": "2026-11-29T19:00:00+01:00",
+"domacin": 19,
+"gost": 9
+},
+"12-HOU-BAL": {
+"pocetak": "2026-11-29T19:00:00+01:00",
+"domacin": 26,
+"gost": 23
+},
+"12-IND-NYG": {
+"pocetak": "2026-11-29T19:00:00+01:00",
+"domacin": 30,
+"gost": 34
+},
+"12-JAX-TEN": {
+"pocetak": "2026-11-29T19:00:00+01:00",
+"domacin": 37,
+"gost": 20
+},
+"12-MIA-NYJ": {
+"pocetak": "2026-11-29T19:00:00+01:00",
+"domacin": 12,
+"gost": 23
+},
+"12-MIN-ATL": {
+"pocetak": "2026-11-29T19:00:00+01:00",
+"domacin": 28,
+"gost": 14
+},
+"12-LAC-NE": {
+"pocetak": "2026-11-29T22:05:00+01:00",
+"domacin": 10,
+"gost": 35
+},
+"12-ARI-WAS": {
+"pocetak": "2026-11-29T22:25:00+01:00",
+"domacin": 17,
+"gost": 27
+},
+"12-SF-SEA": {
+"pocetak": "2026-11-29T22:25:00+01:00",
+"domacin": 20,
+"gost": 17
+},
+"12-CLE-LV": {
+"pocetak": "2026-11-30T02:20:00+01:00",
+"domacin": 13,
+"gost": 16
+},
+"12-TB-CAR": {
+"pocetak": "2026-12-01T02:15:00+01:00",
+"domacin": 20,
+"gost": 38
+},
+"13-LA-KC": {
+"pocetak": "2026-12-04T02:15:00+01:00",
+"domacin": 10,
+"gost": 17
+},
+"13-ATL-DET": {
+"pocetak": "2026-12-06T19:00:00+01:00",
+"domacin": 12,
+"gost": 20
+},
+"13-CHI-JAX": {
+"pocetak": "2026-12-06T19:00:00+01:00",
+"domacin": 27,
+"gost": 9
+},
+"13-CLE-CIN": {
+"pocetak": "2026-12-06T19:00:00+01:00",
+"domacin": 27,
+"gost": 10
+},
+"13-NO-GB": {
+"pocetak": "2026-12-06T19:00:00+01:00",
+"domacin": 20,
+"gost": 33
+},
+"13-NYG-SF": {
+"pocetak": "2026-12-06T19:00:00+01:00",
+"domacin": 23,
+"gost": 33
+},
+"13-TB-LAC": {
+"pocetak": "2026-12-06T19:00:00+01:00",
+"domacin": 20,
+"gost": 12
+},
+"13-TEN-WAS": {
+"pocetak": "2026-12-06T19:00:00+01:00",
+"domacin": 27,
+"gost": 20
+},
+"13-ARI-PHI": {
+"pocetak": "2026-12-06T22:05:00+01:00",
+"domacin": 39,
+"gost": 38
+},
+"13-DEN-MIA": {
+"pocetak": "2026-12-06T22:05:00+01:00",
+"domacin": 41,
+"gost": 10
+},
+"13-MIN-CAR": {
+"pocetak": "2026-12-06T22:25:00+01:00",
+"domacin": 30,
+"gost": 17
+},
+"13-NE-BUF": {
+"pocetak": "2026-12-06T22:25:00+01:00",
+"domacin": 26,
+"gost": 24
+},
+"13-PIT-HOU": {
+"pocetak": "2026-12-07T02:20:00+01:00",
+"domacin": 13,
+"gost": 10
+},
+"13-SEA-DAL": {
+"pocetak": "2026-12-08T02:15:00+01:00",
+"domacin": 36,
+"gost": 10
+},
+"14-NE-MIN": {
+"pocetak": "2026-12-11T02:15:00+01:00",
+"domacin": 9,
+"gost": 10
+},
+"14-BAL-TB": {
+"pocetak": "2026-12-13T19:00:00+01:00",
+"domacin": 32,
+"gost": 33
+},
+"14-CAR-NO": {
+"pocetak": "2026-12-13T19:00:00+01:00",
+"domacin": 52,
+"gost": 35
+},
+"14-CIN-KC": {
+"pocetak": "2026-12-13T19:00:00+01:00",
+"domacin": 30,
+"gost": 20
+},
+"14-CLE-ATL": {
+"pocetak": "2026-12-13T19:00:00+01:00",
+"domacin": 27,
+"gost": 13
+},
+"14-DET-TEN": {
+"pocetak": "2026-12-13T19:00:00+01:00",
+"domacin": 31,
+"gost": 24
+},
+"14-MIA-CHI": {
+"pocetak": "2026-12-13T19:00:00+01:00",
+"domacin": 23,
+"gost": 29
+},
+"14-NYJ-DEN": {
+"pocetak": "2026-12-13T19:00:00+01:00",
+"domacin": 22,
+"gost": 24
+},
+"14-PHI-IND": {
+"pocetak": "2026-12-13T19:00:00+01:00",
+"domacin": 0,
+"gost": 27
+},
+"14-WAS-HOU": {
+"pocetak": "2026-12-13T19:00:00+01:00",
+"domacin": 22,
+"gost": 19
+},
+"14-LV-LAC": {
+"pocetak": "2026-12-13T22:05:00+01:00",
+"domacin": 18,
+"gost": 41
+},
+"14-SEA-NYG": {
+"pocetak": "2026-12-13T22:25:00+01:00",
+"domacin": 38,
+"gost": 10
+},
+"14-SF-LA": {
+"pocetak": "2026-12-13T22:25:00+01:00",
+"domacin": 27,
+"gost": 12
+},
+"14-GB-BUF": {
+"pocetak": "2026-12-14T02:20:00+01:00",
+"domacin": 37,
+"gost": 40
+},
+"14-JAX-PIT": {
+"pocetak": "2026-12-15T02:15:00+01:00",
+"domacin": 27,
+"gost": 9
+},
+"15-LAC-SF": {
+"pocetak": "2026-12-18T02:15:00+01:00",
+"domacin": 21,
+"gost": 31
+},
+"15-PHI-SEA": {
+"pocetak": "2026-12-19T23:00:00+01:00",
+"domacin": 17,
+"gost": 25
+},
+"15-BUF-CHI": {
+"pocetak": "2026-12-20T02:20:00+01:00",
+"domacin": 34,
+"gost": 28
+},
+"15-CAR-CIN": {
+"pocetak": "2026-12-20T19:00:00+01:00",
+"domacin": 45,
+"gost": 20
+},
+"15-GB-MIA": {
+"pocetak": "2026-12-20T19:00:00+01:00",
+"domacin": 28,
+"gost": 7
+},
+"15-HOU-JAX": {
+"pocetak": "2026-12-20T19:00:00+01:00",
+"domacin": 10,
+"gost": 16
+},
+"15-NYG-CLE": {
+"pocetak": "2026-12-20T19:00:00+01:00",
+"domacin": 21,
+"gost": 13
+},
+"15-PIT-BAL": {
+"pocetak": "2026-12-20T19:00:00+01:00",
+"domacin": 13,
+"gost": 13
+},
+"15-TB-NO": {
+"pocetak": "2026-12-20T19:00:00+01:00",
+"domacin": 20,
+"gost": 32
+},
+"15-TEN-IND": {
+"pocetak": "2026-12-20T19:00:00+01:00",
+"domacin": 20,
+"gost": 14
+},
+"15-WAS-ATL": {
+"pocetak": "2026-12-20T19:00:00+01:00",
+"domacin": 21,
+"gost": 22
+},
+"15-ARI-NYJ": {
+"pocetak": "2026-12-20T22:05:00+01:00",
+"domacin": 14,
+"gost": 35
+},
+"15-LA-DAL": {
+"pocetak": "2026-12-20T22:25:00+01:00",
+"domacin": 30,
+"gost": 23
+},
+"15-LV-DEN": {
+"pocetak": "2026-12-20T22:25:00+01:00",
+"domacin": 30,
+"gost": 31
+},
+"15-MIN-DET": {
+"pocetak": "2026-12-21T02:20:00+01:00",
+"domacin": 24,
+"gost": 27
+},
+"15-KC-NE": {
+"pocetak": "2026-12-22T02:15:00+01:00",
+"domacin": 20,
+"gost": 23
+},
+"16-PHI-HOU": {
+"pocetak": "2026-12-25T02:15:00+01:00",
+"domacin": 13,
+"gost": 17
+},
+"16-CHI-GB": {
+"pocetak": "2026-12-25T19:00:00+01:00",
+"domacin": 21,
+"gost": 19
+},
+"16-DEN-BUF": {
+"pocetak": "2026-12-25T22:30:00+01:00",
+"domacin": 20,
+"gost": 24
+},
+"16-SEA-LA": {
+"pocetak": "2026-12-26T02:15:00+01:00",
+"domacin": 20,
+"gost": 13
+},
+"16-IND-CIN": {
+"pocetak": "2026-12-26T22:30:00+01:00",
+"domacin": 23,
+"gost": 41
+},
+"16-MIN-WAS": {
+"pocetak": "2026-12-27T02:00:00+01:00",
+"domacin": 10,
+"gost": 17
+},
+"16-ATL-TB": {
+"pocetak": "2026-12-27T19:00:00+01:00",
+"domacin": 9,
+"gost": 26
+},
+"16-BAL-CLE": {
+"pocetak": "2026-12-27T19:00:00+01:00",
+"domacin": 23,
+"gost": 20
+},
+"16-MIA-LAC": {
+"pocetak": "2026-12-27T19:00:00+01:00",
+"domacin": 20,
+"gost": 22
+},
+"16-NO-ARI": {
+"pocetak": "2026-12-27T19:00:00+01:00",
+"domacin": 41,
+"gost": 16
+},
+"16-NYJ-NE": {
+"pocetak": "2026-12-27T19:00:00+01:00",
+"domacin": 34,
+"gost": 0
+},
+"16-PIT-CAR": {
+"pocetak": "2026-12-27T19:00:00+01:00",
+"domacin": 6,
+"gost": 16
+},
+"16-LV-TEN": {
+"pocetak": "2026-12-27T22:05:00+01:00",
+"domacin": 16,
+"gost": 10
+},
+"16-KC-SF": {
+"pocetak": "2026-12-27T22:25:00+01:00",
+"domacin": 20,
+"gost": 9
+},
+"16-DAL-JAX": {
+"pocetak": "2026-12-28T02:20:00+01:00",
+"domacin": 24,
+"gost": 30
+},
+"16-DET-NYG": {
+"pocetak": "2026-12-29T02:15:00+01:00",
+"domacin": 17,
+"gost": 10
+}
+}

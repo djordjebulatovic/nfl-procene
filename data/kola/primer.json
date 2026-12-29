@@ -1,0 +1,34 @@
+{
+ "kolo": "primer",
+ "naslov": "Primer popunjenog meča",
+ "primer": true,
+ "linije": null,
+ "mecevi": [
+  {
+   "id": "primer-1",
+   "pocetak": "2027-01-03T19:00:00+01:00",
+   "domacin": "Domaćin",
+   "gost": "Gost",
+   "linijaSad": { "hendikep": -7.5, "total": 48.5 },
+   "linijaBb": { "hendikep": -7.5, "h1": 1.90, "h2": 1.90, "total": 48.5, "manje": 1.90, "vise": 1.90, "vreme": "17:35" },
+   "status": "spremno",
+   "priprema": null,
+   "kandidati": [],
+   "tokovi": {
+    "mnogo": { "sansa": 45, "razlog": "Oba napada su kompletna, a gostu fale dva startna kornerbeka." },
+    "malo": { "sansa": 20, "razlog": "Samo ako vetar ojača posle poluvremena." }
+   },
+   "procene": [
+    { "id": "p1", "tip": "Drugi hvatač gosta Manje 38.5 jardi", "trziste": "Igrač", "kvota": 1.85, "kvotaPrava": true, "procenat": 62, "tok": "oba", "zasto": "Glavni hvatač gosta je tek sada van, pa je ostalima linija skočila.", "uslov": "linija ostaje bar 37.5", "izabrana": true, "ishod": null, "ostvareno": null },
+    { "id": "p2", "tip": "QB domaćina Više 258.5 jardi", "trziste": "Igrač", "kvota": 1.85, "kvotaPrava": true, "procenat": 56, "tok": "oba", "zasto": "Šansa za mnogo poena je povećana, a QB najviše zavisi od toga.", "uslov": null, "izabrana": false, "ishod": null, "ostvareno": null },
+    { "id": "p3", "tip": "Prvi RB gosta Manje 47.5 jardi", "trziste": "Igrač", "kvota": 1.80, "kvotaPrava": false, "procenat": 57, "tok": "oba", "zasto": "Gost je autsajder za 7,5, pa verovatno juri rezultat.", "uslov": null, "izabrana": false, "ishod": null, "ostvareno": null }
+   ],
+   "provere": {
+    "sharp": "Isti smer. Linija je sa −6.5 otišla na −7.5 uz manje od pola tiketa na domaćinu.",
+    "polymarket": "Domaćin 76%, od jutra porastao za 2 poena.",
+    "sudija": null
+   },
+   "rezultat": null
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "prag": 54.1,
+ "pragKvota": 1.85,
+ "napomena": "BB linije igrača iz obe tabele, od 4. kola. Provereno je oko 50 kombinacija, pa deo može biti slučajnost.",
+ "situacije": [
+  {
+   "naziv": "Glavni hvatač (8+ meta) je van: Manje na ostale WR i TE",
+   "s2025": [
+    30,
+    15
+   ],
+   "s2026": [
+    18,
+    10
+   ],
+   "status": "papir"
+  },
+  {
+   "naziv": "Prvi RB autsajdera za 7+: Manje",
+   "s2025": [
+    41,
+    37
+   ],
+   "s2026": [
+    32,
+    19
+   ],
+   "status": "papir"
+  },
+  {
+   "naziv": "Prvi RB svakog autsajdera: Manje",
+   "s2025": [
+    139,
+    125
+   ],
+   "s2026": [
+    126,
+    94
+   ],
+   "status": "papir"
+  },
+  {
+   "naziv": "Prvi meč sa rezervnim QB-om: RB Manje",
+   "s2025": [
+    25,
+    16
+   ],
+   "s2026": [
+    24,
+    21
+   ],
+   "status": "papir"
+  },
+  {
+   "naziv": "RB Manje protiv top 10 odbrane, linija 35+",
+   "s2025": [
+    67,
+    65
+   ],
+   "s2026": [
+    61,
+    32
+   ],
+   "status": "podatak"
+  },
+  {
+   "naziv": "Glavni hvatač (6+ meta) je van: Manje na ostale WR i TE",
+   "s2025": [
+    70,
+    51
+   ],
+   "s2026": [
+    43,
+    40
+   ],
+   "status": "podatak"
+  },
+  {
+   "naziv": "Prvi meč sa rezervnim QB-om: WR i TE Manje",
+   "s2025": [
+    51,
+    46
+   ],
+   "s2026": [
+    47,
+    49
+   ],
+   "status": "ne"
+  },
+  {
+   "naziv": "RB Manje u 2. ili 3. meču po povratku",
+   "s2025": [
+    8,
+    12
+   ],
+   "s2026": [
+    26,
+    26
+   ],
+   "status": "ne"
+  },
+  {
+   "naziv": "RB Manje kad se vraća kolega (6+ nošenja)",
+   "s2025": [
+    3,
+    7
+   ],
+   "s2026": [
+    9,
+    5
+   ],
+   "status": "ne"
+  },
+  {
+   "naziv": "RB Više: slaba odbrana, uloga raste, favorit",
+   "s2025": [
+    29,
+    40
+   ],
+   "s2026": [
+    36,
+    24
+   ],
+   "status": "ne"
+  },
+  {
+   "naziv": "RB Više kad je kolega (8+ nošenja) van",
+   "s2025": [
+    13,
+    15
+   ],
+   "s2026": [
+    23,
+    21
+   ],
+   "status": "ne"
+  }
+ ],
+ "tok": {
+  "napomena": "Koliko često igrač prebaci BB liniju, sezone 2025 i 2026. „Mnogo“ i „malo“ znači bar 7 poena iznad ili ispod linije.",
+  "redovi": [
+   [
+    "QB",
+    69,
+    52,
+    32
+   ],
+   [
+    "Prvi WR",
+    62,
+    47,
+    37
+   ],
+   [
+    "Prvi TE",
+    58,
+    47,
+    40
+   ],
+   [
+    "Drugi WR",
+    48,
+    48,
+    41
+   ],
+   [
+    "Prvi RB",
+    55,
+    47,
+    43
+   ]
+  ]
+ },
+ "prviTd": {
+  "napomena": "Šansa favorita, iz 1.588 mečeva od 2021.",
+  "redovi": [
+   [
+    0,
+    3,
+    53,
+    30
+   ],
+   [
+    3.5,
+    6.5,
+    60,
+    39
+   ],
+   [
+    7,
+    30,
+    67,
+    54
+   ]
+  ]
+ }
+}
